@@ -85,14 +85,6 @@ CV_HW1/
     └── metrics.csv            <- full metrics table
 ```
 
-## Repository link (placeholder)
-
-> **Repository URL:** `https://github.com/<your-username>/image_enhancement_hw1`
-> (replace with the URL of the git host you push this directory to)
-
-To publish: `git init && git add . && git commit -m "HW1 image enhancement"` then push to
-your preferred host (GitHub / GitLab / Bitbucket). All code, data and results
-in this directory are safe to redistribute under the licences listed above.
 
 ```
 
