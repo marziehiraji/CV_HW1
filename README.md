@@ -87,9 +87,6 @@ CV_HW1/
 
 
 
-```
-
-
 
 ## Image sources and licenses
 
