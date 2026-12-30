@@ -66,7 +66,7 @@ python3 run_pipeline.py --skip-data
 ## File structure
 
 ```
-image_enhancement_hw1/
+CV_HW1/
 ├── README.md                  <- this file
 ├── requirements.txt
 ├── run_pipeline.py            <- entry point: runs the full experiment
