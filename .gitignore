@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Pipeline build artefacts (these are committed for reproducibility,
+# but you may regenerate them by running `python3 run_pipeline.py`).
+# Keep them in the repository so the README's "Minimum reproducibility
+# requirements" are satisfied without re-running the experiment.
