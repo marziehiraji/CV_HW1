@@ -23,9 +23,6 @@ real photographs.
    every enhanced image and the clean original reference.
 5. Saves side-by-side comparison figures, per-image metric bar charts,
    the processed images, and a `results/metrics.csv` table.
-6. The PDF report `report/HW1_ImageEnhancement_Report.pdf` summarises
-   objective, methods, parameters, figures, the metrics table and a
-   critical discussion.
 
 ## Python version and dependencies
 
@@ -82,16 +79,10 @@ image_enhancement_hw1/
 ├── data/
 │   ├── original/              <- 4 clean reference images
 │   └── degraded/              <- 4 degraded images (seed=42)
-├── results/
-│   ├── processed/             <- 16 enhanced images (4 images x 4 methods)
-│   ├── figures/               <- comparison + metric figures
-│   └── metrics.csv            <- full metrics table
-├── tools/                     <- (optional) report PDF generation scripts
-│   ├── cover.html             <- Template 03 academic cover HTML
-│   ├── build_report_body.py   <- ReportLab body PDF generator
-│   └── build_report_merge.py  <- merges cover + body into final PDF
-└── report/
-    └── HW1_ImageEnhancement_Report.pdf
+└── results/
+    ├── processed/             <- 16 enhanced images (4 images x 4 methods)
+    ├── figures/               <- comparison + metric figures
+    └── metrics.csv            <- full metrics table
 ```
 
 ## Repository link (placeholder)
@@ -103,28 +94,8 @@ To publish: `git init && git add . && git commit -m "HW1 image enhancement"` the
 your preferred host (GitHub / GitLab / Bitbucket). All code, data and results
 in this directory are safe to redistribute under the licences listed above.
 
-## Regenerating the PDF report
-
-The submitted PDF is `report/HW1_ImageEnhancement_Report.pdf`.
-If you edit any of the report text or figures and want to regenerate it:
-
-```bash
-# 1. Re-run the pipeline (regenerates figures + metrics.csv)
-python3 run_pipeline.py
-
-# 2. Render the cover HTML to PDF (requires Node + Playwright)
-node <pdf_skill>/scripts/html2poster.js tools/cover.html \
-     --output tools/cover.pdf --width 794px
-
-# 3. Build the body PDF (requires reportlab + pypdf + Pillow)
-python3 tools/build_report_body.py
-
-# 4. Merge cover + body into the final PDF
-python3 tools/build_report_merge.py
 ```
 
-Step 2 requires the `pdf` skill's `html2poster.js`; if you do not have it,
-a reasonable alternative is to skip the cover and use the body PDF directly.
 
 
 
